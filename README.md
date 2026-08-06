@@ -4,9 +4,9 @@
 
 <div align="center">
 
-### מפתחת ומומחית AI · בונה מערכות חכמות · מטמיעה AI בעסקים
+### מתכנתת ומומחית AI · בונה מערכות שלמות מקצה לקצה
 
-<sub>AI Expert Developer · Building intelligent systems, automations and AI agents · Helping businesses adopt AI</sub>
+<sub>Full-stack developer specializing in AI · Building complete systems, automations and AI agents</sub>
 
 [![האתר שלי](https://img.shields.io/badge/האתר_שלי-shulamit--ai.co.il-2DD4BF?style=for-the-badge&logoColor=white)](https://shulamit-ai.co.il)
 
@@ -18,44 +18,42 @@
 
 ## 👋 נעים להכיר
 
-אני **שולמית**, מפתחת ומומחית בינה מלאכותית.
+אני **שולמית**, מתכנתת.
 
-אחרי שנים בהייטק כמתכנתת, אני בונה היום מערכות שרצות באמת — אתרים, אפליקציות, אוטומציות וסוכני AI — ומלווה בעלי עסקים בהכנסת בינה מלאכותית לעבודה היומיומית שלהם.
+אחרי שנים בהייטק התמחיתי בבינה מלאכותית, והיום אני בונה מערכות שלמות לבד — צד לקוח, צד שרת, מסד נתונים ושכבת ה-AI — בקצב של **vibe coding**.
 
-העבודה שלי מתחילה בצורך העסקי ונגמרת במוצר שעובד. עובדת בעיקר עם **Claude Code**, בקצב של **vibe coding**.
+חלק מהעבודה היא מוצרים שאני מפתחת לעצמי, וחלק היא פיתוח ללקוחות.
 
-## 🎯 מה אני עושה
+## 🧠 איך אני עובדת
 
-| 🛠️ פיתוח מערכות ותוכנה | 🤖 הטמעת AI בעסקים |
-|---|---|
-| אתרים ודפי נחיתה | אפיון תהליכים וזיהוי הזדמנויות |
-| אפליקציות ומערכות פול-סטאק | אוטומציה של עבודה ידנית חוזרת |
-| סוכני AI ואוטומציות | מערכת AI ייעודית, בנויה לעסק |
-| דשבורדים ואינטגרציות בין מערכות | ליווי והדרכה לצוות |
+- **מקצה לקצה** — מהאפיון ועד הפריסה. לא מוסרת חצי מערכת
+- **אבטחה בקוד, לא במסמך** — הרשאות ברמת מסד הנתונים, הפרדת נתונים, ולידציה בשני הצדדים
+- **עברית ו-RTL כאזרח ראשון** — לא תוספת בסוף, אלא הנחת יסוד
+- **מהר, ובלי לוותר על איכות** — Claude Code הוא כלי עבודה יומיומי, לא גימיק
 
 ## 🚀 עבודות נבחרות
 
 ### 💞 באשערטבוט — מערכת שידוכים חכמה
-מערכת AI לשדכנים מקצועיים שהופכת שעות של חיפוש ידני לדקות: מייבאת את המאגר הקיים, מנתחת פרופילים, ומציעה התאמות עם ציון והסבר — בלי לשנות את שיטת העבודה.
-<br/>`React` `TypeScript` `Supabase` `OpenAI`
+מערכת AI לשדכנים מקצועיים שהופכת שעות של חיפוש ידני לדקות: מייבאת את המאגר הקיים, מנתחת פרופילים, ומציעה התאמות עם ציון והסבר. סינון קשיח ולוגי לפני קריאה למודל, כדי לשמור על עלות נמוכה ותוצאה חכמה. הפרדה מלאה בין שדכנים ברמת מסד הנתונים.
+<br/>`React` `TypeScript` `Supabase` `OpenAI` · [**לקוד**](https://github.com/ShulamitKo/bashertbot-mvp)
 
 ### 👂 לחשן — עוזר AI חי לפגישות
-מקשיב לפגישת Google Meet בזמן אמת ולוחש את המשפט הנכון בחלונית פרטית שרק אתם רואים. עברית מלידה, והכל נשאר במחשב — בלי בוט שמצטרף לשיחה.
-<br/>`Python` `תוסף Chrome` `WebSocket` `LLM` · [**לצפייה בדמו**](https://shulamitko.github.io/lachshan-landing/)
+מקשיב לפגישת Google Meet בזמן אמת ולוחש את המשפט הנכון בחלונית פרטית שרק אתם רואים. עברית מלידה, והכל רץ מקומית — בלי בוט שמצטרף לשיחה ובלי העלאה לענן.
+<br/>`Python` `תוסף Chrome` `WebSocket` `LLM` · [**לדמו**](https://shulamitko.github.io/lachshan-landing/) · <sub>מוצר בבעלותי, הקוד סגור</sub>
 
 ### 📍 מקומות לדייטים — פלטפורמה חברתית
-איפה יוצאים הערב? פלטפורמה חיה למציאה, שיתוף ודירוג של מקומות ברחבי הארץ — מפה אינטראקטיבית, סינון מתקדם, ביקורות וניהול תוכן מלא.
+פלטפורמה חיה למציאה, שיתוף ודירוג של מקומות ברחבי הארץ — מפה אינטראקטיבית, סינון מתקדם, מערכת ביקורות, ניהול תוכן ומודרציה.
 <br/>`React` `TypeScript` `Supabase` `Mapbox` · [**לאתר החי**](https://datespots.vercel.app/)
 
 ### 💬 מעקב תקשורת לקוחות בוואטסאפ, ישר ל-CRM
-כל התכתבות עם לקוח נכנסת לכרטיס שלו ב-CRM לבד — שני הצדדים, לפי תאריך — כך שלפני כל מענה יש את ההקשר המלא, בלי שאיש רושם דבר. שיחה שלא הוגדרה כעסקית לא נקלטת כלל.
-<br/>`Node.js` `Baileys` `SQLite` `Python`
+כל התכתבות עם לקוח נכנסת לכרטיס שלו ב-CRM לבד — שני הצדדים, לפי תאריך — בלי שאיש רושם דבר. שיחה שלא הוגדרה כעסקית לא נקלטת כלל, וזה נאכף בקוד. רץ לבד ומתאושש מניתוק.
+<br/>`Node.js` `Baileys` `SQLite` `Python` · <sub>נוגע בשיחות אמיתיות, הקוד סגור</sub>
 
 ### 🧘 מחולל מדיטציות אישיות
-בוחרים סוג, משך וסגנון — ושלושה מודלים עובדים יחד: אחד כותב, אחד מקריא בקול מרגיע, ואחד יוצר תמונה מלווה.
+בוחרים סוג, משך וסגנון — ושלושה מודלים עובדים יחד בזרימה אחת: אחד כותב, אחד מקריא בקול, ואחד מייצר תמונה מלווה.
 <br/>`Claude` `ElevenLabs` `Gemini` · [**לאתר החי**](https://meditation-app-full.vercel.app/) · [**לקוד**](https://github.com/ShulamitKo/meditation-app)
 
-## 🧰 הכלים שאני עובדת איתם
+## 🧰 הסטאק
 
 </div>
 
@@ -68,6 +66,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -76,9 +75,13 @@
 
 <div dir="rtl" align="right">
 
+## 💼 ולעסקים
+
+לצד הפיתוח, אני מלווה עסקים בהכנסת AI לעבודה היומיומית — אפיון תהליכים וזיהוי הזדמנויות, אוטומציה של עבודה ידנית חוזרת, ובניית מערכת AI ייעודית לעסק.
+
 ## 📬 מדברים?
 
-מחפשים מישהי שתבנה לכם את זה, או שתעזור לכם להכניס AI לעסק?
+פתוחה להזדמנויות פיתוח, שיתופי פעולה ופרויקטים.
 
 ### 🌐 [shulamit-ai.co.il](https://shulamit-ai.co.il)
 
