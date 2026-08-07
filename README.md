@@ -22,8 +22,8 @@
 
 אחרי שנים בהייטק התמחיתי בבינה מלאכותית, והיום אני עושה שני דברים:
 
-**בונה מערכות שלמות** — צד לקוח, צד שרת, מסד נתונים ושכבת ה-AI, הכל לבד ובקצב של **vibe coding**.
-**ומלווה עסקים בהטמעת AI** — מאפיון התהליכים ועד מערכת שרצה אצלם בפועל.
+- 🛠️ **בונה מערכות שלמות** — צד לקוח, צד שרת, מסד נתונים ושכבת ה-AI. הכל לבד, ובקצב של **vibe coding**
+- 🤖 **ומלווה עסקים בהטמעת AI** — מאפיון התהליכים ועד מערכת שרצה אצלם בפועל
 
 חלק מהעבודה היא מוצרים שאני מפתחת לעצמי, וחלק היא פיתוח ללקוחות.
 
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
