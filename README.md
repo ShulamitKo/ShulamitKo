@@ -4,9 +4,9 @@
 
 <div align="center">
 
-### מתכנתת ומומחית AI · בונה מערכות שלמות מקצה לקצה
+### מתכנתת ומומחית AI · בונה מערכות שלמות · ומטמיעה AI בעסקים
 
-<sub>Full-stack developer specializing in AI · Building complete systems, automations and AI agents</sub>
+<sub>Full-stack developer specializing in AI · Building complete systems and AI agents · Helping businesses adopt AI</sub>
 
 [![האתר שלי](https://img.shields.io/badge/האתר_שלי-shulamit--ai.co.il-2DD4BF?style=for-the-badge&logoColor=white)](https://shulamit-ai.co.il)
 
@@ -20,9 +20,21 @@
 
 אני **שולמית**, מתכנתת.
 
-אחרי שנים בהייטק התמחיתי בבינה מלאכותית, והיום אני בונה מערכות שלמות לבד — צד לקוח, צד שרת, מסד נתונים ושכבת ה-AI — בקצב של **vibe coding**.
+אחרי שנים בהייטק התמחיתי בבינה מלאכותית, והיום אני עושה שני דברים:
+
+**בונה מערכות שלמות** — צד לקוח, צד שרת, מסד נתונים ושכבת ה-AI, הכל לבד ובקצב של **vibe coding**.
+**ומלווה עסקים בהטמעת AI** — מאפיון התהליכים ועד מערכת שרצה אצלם בפועל.
 
 חלק מהעבודה היא מוצרים שאני מפתחת לעצמי, וחלק היא פיתוח ללקוחות.
+
+## 🎯 שני קווי העבודה
+
+| 🛠️ פיתוח מערכות ותוכנה | 🤖 הטמעת AI בעסקים |
+|---|---|
+| אתרים ודפי נחיתה | אפיון תהליכים וזיהוי הזדמנויות |
+| אפליקציות ומערכות פול-סטאק | אוטומציה של עבודה ידנית חוזרת |
+| סוכני AI ואוטומציות | מערכת AI ייעודית, בנויה לעסק |
+| דשבורדים ואינטגרציות בין מערכות | ליווי והדרכה לצוות |
 
 ## 🧠 איך אני עובדת
 
@@ -51,7 +63,7 @@
 
 ### 🧘 מחולל מדיטציות אישיות
 בוחרים סוג, משך וסגנון — ושלושה מודלים עובדים יחד בזרימה אחת: אחד כותב, אחד מקריא בקול, ואחד מייצר תמונה מלווה.
-<br/>`Claude` `ElevenLabs` `Gemini` · [**לאתר החי**](https://meditation-app-full.vercel.app/) · [**לקוד**](https://github.com/ShulamitKo/meditation-app)
+<br/>`Claude` `ElevenLabs` `Gemini` · [**לאתר החי**](https://meditation-web-app-psi.vercel.app/) · [**לקוד**](https://github.com/ShulamitKo/meditation-app)
 
 ## 🧰 הסטאק
 
@@ -59,6 +71,8 @@
 
 <div align="center">
 
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -67,21 +81,18 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 </div>
 
 <div dir="rtl" align="right">
 
-## 💼 ולעסקים
-
-לצד הפיתוח, אני מלווה עסקים בהכנסת AI לעבודה היומיומית — אפיון תהליכים וזיהוי הזדמנויות, אוטומציה של עבודה ידנית חוזרת, ובניית מערכת AI ייעודית לעסק.
-
 ## 📬 מדברים?
 
-פתוחה להזדמנויות פיתוח, שיתופי פעולה ופרויקטים.
+פתוחה להזדמנויות פיתוח, שיתופי פעולה ופרויקטים — ולעסקים שרוצים להכניס AI לעבודה היומיומית.
 
 ### 🌐 [shulamit-ai.co.il](https://shulamit-ai.co.il)
 
